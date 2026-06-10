@@ -1,0 +1,20 @@
+Extracted text from the image:
+
+Sources and References
+
+1. GitHub Blog — “GitHub Copilot is moving to usage-based billing,” published April 27, 2026. Used for the June 1, 2026 transition, GitHub AI Credits, token-based billing, unchanged base plan pricing, free code completions / Next Edit Suggestions, and removal of fallback experiences.
+https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/
+
+2. GitHub Docs — “Models and pricing for GitHub Copilot.” Used for how tokens are counted, how usage is converted to GitHub AI Credits, the statement that 1 AI Credit equals $0.01 USD, plan-level billing behavior, and per-model token pricing.
+https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing
+
+3. GitHub Docs — GitHub Copilot billing documentation for individual, business, and enterprise usage-based billing. Used for credit allowances, overage behavior, and organization/enterprise pooling and budget-control concepts.
+https://docs.github.com/en/copilot/concepts/billing/copilot-billing
+
+4. GitHub Docs — GitHub Copilot documentation for IDE usage, chat, inline chat, model selection, and workspace context references. Used for practical workflow guidance such as using focused file context, starting new chats, and selecting appropriate Copilot experiences.
+https://docs.github.com/en/copilot
+
+5. GitHub Community — Community discussion and user feedback on Copilot AI Credits / usage-based billing. Used as supporting context for developer concerns, cost-awareness practices, and real-world usage patterns.
+https://github.com/orgs/community/discussions
+
+Note: Credit-consumption examples in this guide are illustrative estimates. Actual usage depends on selected model, prompt size, repository context, conversation history, generated output, cache behavior, and organization-level Copilot settings.
